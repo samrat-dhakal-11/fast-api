@@ -176,7 +176,7 @@ def update_patient(patient_id: str, patient_update: PatientUpdate):
   #pydantic data to dictonary
   exisiting_patient_info=patient_pydantic_obj.model_dump(exclude=['id'])
   
-  #add this dict to data
+  #add this dict to data  
   data[patient_id]=exisiting_patient_info
   
   save_data(data)
