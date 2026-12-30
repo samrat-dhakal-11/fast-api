@@ -14,14 +14,14 @@ def predict_output(user_input: dict):
 
     df = pd.DataFrame([user_input])
 
-    # Predict the class
+    # Predict the class of the model
     predicted_class = model.predict(df)[0]
 
     # Get probabilities for all classes
     probabilities = model.predict_proba(df)[0]
     confidence = max(probabilities)
     
-    # Create mapping: {class_name: probability}
+    # Create mapping: {class_name: probability} 
     class_probs = dict(zip(class_labels, map(lambda p: round(p, 4), probabilities)))
 
     return {
