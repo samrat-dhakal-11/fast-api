@@ -2,3 +2,7 @@ fast-api
 .env
 __pycache__.fast-api/
 .DS_Store
+
+.fast-api/
+__pycache__/
+.DS_Store
